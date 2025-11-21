@@ -1,2 +1,5 @@
-# Writing-tutorial
-Tutorial for writing 
+# 科技期刊与统计类论文写作及发表指导
+
+- 海军工程学院第6期优师计划培训班 (上海)
+
+- 2025-11-7
